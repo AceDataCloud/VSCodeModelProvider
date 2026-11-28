@@ -14,8 +14,6 @@ Copilot Business and Enterprise administrators can disable Bring Your Own Langua
 
 ## 2. Get an Ace Data Cloud application API key
 
-New account? Register and sign in first. If the Applications page has no General application yet, choose **Initialize General Application**, then continue with the key steps below.
-
 1. Sign in to [Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=vscodemodelprovider_readme_api_key).
 2. Open **General application** and use its API key, or choose **Manage Keys → Create** for a separate VS Code key. Check **OpenAI chat** access, current model pricing, and your balance first.
 3. If you restrict **Allowed APIs**, allow the model-list and chat-completions APIs used by this extension: `GET /openai/models` and `POST /openai/chat/completions`. Copy the token string without `Bearer ` or quotes.

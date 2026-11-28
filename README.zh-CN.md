@@ -14,8 +14,6 @@ Copilot Business 和 Enterprise 管理员可以关闭自带模型 Key（BYOK）�
 
 ## 2. 获取应用 API Key
 
-首次使用请先注册并登录；如果应用页还没有通用应用，点击 **初始化通用应用（Initialize General Application）**，再按下面步骤管理密钥。
-
 1. 登录 [Ace Data Cloud 应用管理](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=vscodemodelprovider_readme_api_key)。
 2. 打开 **General application**，使用现有 API Key，或选择 **Manage Keys → Create** 为 VS Code 单独创建 Key。先确认 **OpenAI chat** 服务权限、当前模型价格和余额。
 3. 如果设置了 **Allowed APIs**，请允许扩展使用的模型列表和聊天接口：`GET /openai/models`、`POST /openai/chat/completions`。只复制 Token 本身，不要加 `Bearer ` 或引号。
