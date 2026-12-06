@@ -2,15 +2,23 @@
   "name": "chat-models",
   "displayName": "Ace Data Cloud Chat Models",
   "description": "Use Ace Data Cloud chat models in the VS Code Chat model picker with your own API key.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "publisher": "acedatacloud",
   "icon": "icon.png",
   "license": "MIT",
   "engines": {
     "vscode": "^1.138.0"
   },
-  "categories": ["AI", "Chat"],
-  "keywords": ["ace data cloud", "chat models", "byok", "language model provider"],
+  "categories": [
+    "AI",
+    "Chat"
+  ],
+  "keywords": [
+    "ace data cloud",
+    "chat models",
+    "byok",
+    "language model provider"
+  ],
   "main": "./out/extension.js",
   "repository": {
     "type": "git",
@@ -20,7 +28,10 @@
   "bugs": {
     "url": "https://github.com/AceDataCloud/VSCodeModelProvider/issues"
   },
-  "activationEvents": ["onStartupFinished", "onLanguageModelChatProvider:acedatacloud"],
+  "activationEvents": [
+    "onStartupFinished",
+    "onLanguageModelChatProvider:acedatacloud"
+  ],
   "contributes": {
     "languageModelChatProviders": [
       {
