@@ -102,7 +102,7 @@ export class AceChatProvider implements vscode.LanguageModelChatProvider {
   private async setApiKey(): Promise<void> {
     const value = await vscode.window.showInputBox({
       title: 'Ace Data Cloud API key',
-      prompt: 'Paste an application API key from Ace Data Cloud. This is a read-only validation step.',
+      prompt: 'Paste the application API key from https://platform.acedata.cloud/console/applications?utm_source=vscode&utm_medium=referral&utm_campaign=evergreen. Saving checks the model list.',
       password: true,
       ignoreFocusOut: true,
       validateInput: value => value.trim() ? undefined : 'An API key is required.'
